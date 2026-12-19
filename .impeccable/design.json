@@ -86,21 +86,41 @@
       }
     },
     "typographyMeta": {
-      "display": {
-        "displayName": "Display",
-        "purpose": "The 貪食蛇 title in the platform display."
-      },
       "score": {
         "displayName": "Score",
         "purpose": "Platform-display station count, tabular numerals."
       },
+      "score-compact": {
+        "displayName": "Score (short screens)",
+        "purpose": "Score under 700px viewport height."
+      },
+      "display": {
+        "displayName": "Display",
+        "purpose": "The 貪食蛇 title."
+      },
+      "stat": {
+        "displayName": "Stat",
+        "purpose": "Result numbers; title on short screens."
+      },
+      "action": {
+        "displayName": "Action",
+        "purpose": "Primary button labels."
+      },
       "title": {
         "displayName": "Title",
-        "purpose": "Panel headings."
+        "purpose": "Panel and state headings."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "Swipe hint."
       },
       "body": {
         "displayName": "Body",
-        "purpose": "Hints and stat rows."
+        "purpose": "Toggles and unit labels."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Best score, secondary hints, stat labels."
       },
       "label-en": {
         "displayName": "Label EN",
@@ -143,7 +163,7 @@
       "refersTo": "button-primary",
       "description": "The one primary action: 開車, 繼續 or 再開車.",
       "html": "<button class=\"ds-btn-primary\">開車 <svg viewBox=\"0 0 22 22\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 11h15M12 5l6 6-6 6\"/></svg></button>",
-      "css": ".ds-btn-primary{display:inline-flex;align-items:center;gap:12px;height:62px;padding:0 40px;border:0;border-radius:12px;background:#e21d2d;color:#f5f5f2;font:700 24px/1 'Barlow Semi Condensed','PingFang HK',sans-serif;letter-spacing:.14em;cursor:pointer;transition:transform 120ms cubic-bezier(.16,1,.3,1),background 120ms}.ds-btn-primary:hover{background:#ec4a55}.ds-btn-primary:active{background:#b8121f;transform:scale(.98)}.ds-btn-primary:focus-visible{outline:3px solid #ffc20e;outline-offset:3px}"
+      "css": ".ds-btn-primary{display:inline-flex;align-items:center;gap:12px;height:62px;padding:0 40px;border:0;border-radius:12px;background:#e21d2d;color:#f5f5f2;font:700 24px/1 'Barlow Semi Condensed','Snake HK','PingFang HK',sans-serif;letter-spacing:.14em;cursor:pointer;transition:transform 120ms cubic-bezier(.16,1,.3,1),background 120ms}.ds-btn-primary:hover{background:#ec4a55}.ds-btn-primary:active{background:#b8121f;transform:scale(.98)}.ds-btn-primary:focus-visible{outline:3px solid #ffc20e;outline-offset:3px}"
     },
     {
       "name": "Icon Button",
@@ -159,7 +179,7 @@
       "refersTo": "platform-display",
       "description": "Title strip with route mark and station count.",
       "html": "<div class=\"ds-display\"><svg viewBox=\"0 0 32 56\" width=\"32\" height=\"56\" fill=\"none\"><path d=\"M5 48h7a8 8 0 0 0 8-8V25\" stroke=\"#e21d2d\" stroke-width=\"8\" stroke-linecap=\"round\"/><circle cx=\"20\" cy=\"10\" r=\"6.5\" fill=\"#0b1230\" stroke=\"#f5f5f2\" stroke-width=\"3.5\"/></svg><div><div class=\"ds-display-title\">貪食蛇</div><div class=\"ds-display-en\">SNAKE LINE</div></div><div class=\"ds-display-count\"><b>12</b><span>站</span></div></div>",
-      "css": ".ds-display{display:flex;align-items:center;gap:14px;width:360px;padding:12px 18px;border:2px solid #f5f5f2;border-radius:14px;background:#0b1230;color:#f5f5f2;font-family:'Barlow Semi Condensed','PingFang HK',sans-serif}.ds-display-title{font-size:32px;font-weight:700;letter-spacing:.08em;line-height:1.1}.ds-display-en{font-size:15px;font-weight:500;letter-spacing:.22em;color:#b9c1dc}.ds-display-count{margin-left:auto;display:flex;align-items:baseline;gap:4px}.ds-display-count b{font-size:48px;line-height:.95;font-variant-numeric:tabular-nums}.ds-display-count span{font-size:17px;font-weight:700;color:#b9c1dc}"
+      "css": ".ds-display{display:flex;align-items:center;gap:14px;width:360px;padding:12px 18px;border:2px solid #f5f5f2;border-radius:14px;background:#0b1230;color:#f5f5f2;font-family:'Barlow Semi Condensed','Snake HK','PingFang HK',sans-serif}.ds-display-title{font-size:32px;font-weight:700;letter-spacing:.08em;line-height:1.1}.ds-display-en{font-size:15px;font-weight:500;letter-spacing:.22em;color:#b9c1dc}.ds-display-count{margin-left:auto;display:flex;align-items:baseline;gap:4px}.ds-display-count b{font-size:48px;line-height:.95;font-variant-numeric:tabular-nums}.ds-display-count span{font-size:17px;font-weight:700;color:#b9c1dc}"
     },
     {
       "name": "Result Panel",
@@ -167,7 +187,7 @@
       "refersTo": "panel",
       "description": "Bilingual end-of-run sheet over the lower board.",
       "html": "<div class=\"ds-panel\"><div class=\"ds-panel-h\">列車停駛 <span class=\"ds-badge\">新紀錄</span></div><div class=\"ds-panel-en\">SERVICE SUSPENDED</div><div class=\"ds-stats\"><div>今程 <b>12</b></div><div>最高紀錄 <b>30</b></div></div></div>",
-      "css": ".ds-panel{width:340px;padding:14px 16px 12px;border:2px solid #f5f5f2;border-radius:14px;background:#070c22;color:#f5f5f2;font-family:'Barlow Semi Condensed','PingFang HK',sans-serif}.ds-panel-h{display:flex;align-items:center;gap:12px;font-size:22px;font-weight:700;letter-spacing:.06em}.ds-panel-en{font-size:14px;letter-spacing:.22em;color:#b9c1dc}.ds-badge{display:inline-flex;align-items:center;height:28px;padding:0 10px;border-radius:14px;background:#ffc20e;color:#0b1230;font-size:15px}.ds-stats{display:flex;margin-top:10px;padding-top:8px;border-top:1px solid rgba(245,245,242,.22);color:#b9c1dc;font-size:15px}.ds-stats>div{flex:1;display:flex;justify-content:space-between;align-items:baseline}.ds-stats>div+div{margin-left:14px;padding-left:14px;border-left:1px solid rgba(245,245,242,.22)}.ds-stats b{font-size:28px;color:#f5f5f2}"
+      "css": ".ds-panel{width:340px;padding:14px 16px 12px;border:2px solid #f5f5f2;border-radius:14px;background:#070c22;color:#f5f5f2;font-family:'Barlow Semi Condensed','Snake HK','PingFang HK',sans-serif}.ds-panel-h{display:flex;align-items:center;gap:12px;font-size:22px;font-weight:700;letter-spacing:.06em}.ds-panel-en{font-size:14px;letter-spacing:.22em;color:#b9c1dc}.ds-badge{display:inline-flex;align-items:center;height:28px;padding:0 10px;border-radius:14px;background:#ffc20e;color:#0b1230;font-size:15px}.ds-stats{display:flex;margin-top:10px;padding-top:8px;border-top:1px solid rgba(245,245,242,.22);color:#b9c1dc;font-size:15px}.ds-stats>div{flex:1;display:flex;justify-content:space-between;align-items:baseline}.ds-stats>div+div{margin-left:14px;padding-left:14px;border-left:1px solid rgba(245,245,242,.22)}.ds-stats b{font-size:28px;color:#f5f5f2}"
     },
     {
       "name": "Switch",
@@ -175,7 +195,7 @@
       "refersTo": "",
       "description": "Settings toggle (sound, D-pad).",
       "html": "<button class=\"ds-switch\" role=\"switch\" aria-checked=\"true\"><span>音效</span><i></i></button>",
-      "css": ".ds-switch{display:flex;align-items:center;justify-content:space-between;width:300px;min-height:58px;border:0;background:#070c22;color:#f5f5f2;font:500 18px 'Barlow Semi Condensed','PingFang HK',sans-serif;cursor:pointer}.ds-switch i{position:relative;width:56px;height:32px;border-radius:16px;border:2px solid #e21d2d;background:#e21d2d}.ds-switch i::after{content:'';position:absolute;top:4px;left:28px;width:20px;height:20px;border-radius:50%;background:#f5f5f2}.ds-switch:focus-visible{outline:3px solid #ffc20e;outline-offset:3px}"
+      "css": ".ds-switch{display:flex;align-items:center;justify-content:space-between;width:300px;min-height:58px;border:0;background:#070c22;color:#f5f5f2;font:500 18px 'Barlow Semi Condensed','Snake HK','PingFang HK',sans-serif;cursor:pointer}.ds-switch i{position:relative;width:56px;height:32px;border-radius:16px;border:2px solid #e21d2d;background:#e21d2d}.ds-switch i::after{content:'';position:absolute;top:4px;left:28px;width:20px;height:20px;border-radius:50%;background:#f5f5f2}.ds-switch:focus-visible{outline:3px solid #ffc20e;outline-offset:3px}"
     },
     {
       "name": "Rail Line (signature)",
@@ -205,6 +225,11 @@
         "name": "The Held Amber Rule",
         "body": "Amber means something is about to change (speed, a record). If it appears without a state change, it is wrong.",
         "section": "colors"
+      },
+      {
+        "name": "The Every Glyph Rule",
+        "body": "Any new Chinese text means re-running `tools/make_cjk_font.py`, or the missing characters silently fall back to a platform face.",
+        "section": "typography"
       }
     ],
     "dos": [

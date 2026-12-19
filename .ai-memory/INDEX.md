@@ -2,4 +2,4 @@
 
 未 bootstrap 嘅 project 只登記路徑，未推斷進度。
 
-- [snake](projects/workspace-55b24b1f96ff4c6b.workspace/views/00000010-9c6e2c058d1b/STATE.md)：initialized；checkpoint 10；`.`
+- [snake](projects/workspace-55b24b1f96ff4c6b.workspace/views/00000012-8df5c97f356f/STATE.md)：initialized；checkpoint 12；`.`

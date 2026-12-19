@@ -11,30 +11,57 @@ colors:
   scarlet-press: "#b8121f"
   interchange-amber: "#ffc20e"
 typography:
-  display:
-    fontFamily: "Barlow Semi Condensed, PingFang HK, Noto Sans HK, sans-serif"
-    fontSize: "32px"
-    fontWeight: 700
-    lineHeight: 1.1
-    letterSpacing: "0.08em"
   score:
-    fontFamily: "Barlow Semi Condensed, sans-serif"
+    fontFamily: "Barlow Semi Condensed, Snake HK, PingFang HK, Noto Sans HK, sans-serif"
     fontSize: "48px"
     fontWeight: 700
     lineHeight: 0.95
     letterSpacing: "-0.01em"
     fontFeature: "tnum"
+  score-compact:
+    fontFamily: "Barlow Semi Condensed, Snake HK, PingFang HK, Noto Sans HK, sans-serif"
+    fontSize: "42px"
+    fontWeight: 700
+    lineHeight: 0.95
+    letterSpacing: "-0.01em"
+    fontFeature: "tnum"
+  display:
+    fontFamily: "Barlow Semi Condensed, Snake HK, PingFang HK, Noto Sans HK, sans-serif"
+    fontSize: "32px"
+    fontWeight: 700
+    lineHeight: 1.1
+    letterSpacing: "0.08em"
+  stat:
+    fontFamily: "Barlow Semi Condensed, Snake HK, PingFang HK, Noto Sans HK, sans-serif"
+    fontSize: "28px"
+    fontWeight: 700
+    fontFeature: "tnum"
+  action:
+    fontFamily: "Barlow Semi Condensed, Snake HK, PingFang HK, Noto Sans HK, sans-serif"
+    fontSize: "24px"
+    fontWeight: 700
+    letterSpacing: "0.14em"
   title:
-    fontFamily: "Barlow Semi Condensed, PingFang HK, Noto Sans HK, sans-serif"
+    fontFamily: "Barlow Semi Condensed, Snake HK, PingFang HK, Noto Sans HK, sans-serif"
     fontSize: "22px"
     fontWeight: 700
     letterSpacing: "0.06em"
+  lead:
+    fontFamily: "Barlow Semi Condensed, Snake HK, PingFang HK, Noto Sans HK, sans-serif"
+    fontSize: "19px"
+    fontWeight: 700
+    letterSpacing: "0.04em"
   body:
-    fontFamily: "Barlow Semi Condensed, PingFang HK, Noto Sans HK, sans-serif"
+    fontFamily: "Barlow Semi Condensed, Snake HK, PingFang HK, Noto Sans HK, sans-serif"
     fontSize: "17px"
     fontWeight: 500
+    lineHeight: 1.2
+  caption:
+    fontFamily: "Barlow Semi Condensed, Snake HK, PingFang HK, Noto Sans HK, sans-serif"
+    fontSize: "15px"
+    fontWeight: 500
   label-en:
-    fontFamily: "Barlow Semi Condensed, sans-serif"
+    fontFamily: "Barlow Semi Condensed, Snake HK, PingFang HK, Noto Sans HK, sans-serif"
     fontSize: "14px"
     fontWeight: 500
     letterSpacing: "0.22em"
@@ -42,6 +69,7 @@ rounded:
   board: "10px"
   control: "12px"
   panel: "14px"
+  pill: "999px"
 spacing:
   gap: "12px"
   pad: "15px"
@@ -71,7 +99,7 @@ components:
   badge-record:
     backgroundColor: "{colors.interchange-amber}"
     textColor: "{colors.midnight-enamel}"
-    rounded: "14px"
+    rounded: "{rounded.pill}"
     height: "28px"
 ---
 
@@ -112,14 +140,21 @@ A restrained enamel field carrying one committed line colour, with porcelain for
 **The Held Amber Rule.** Amber means something is about to change (speed, a record). If it appears without a state change, it is wrong.
 
 ## Typography
-**Display / Label Font:** Barlow Semi Condensed (self-hosted woff2, weights 500 and 700, Latin subset) for numerals and English signage. **Chinese:** the platform Hei face (PingFang HK, Noto Sans HK) through the fallback stack. See the note under Do's and Don'ts.
+**One stack for everything:** Barlow Semi Condensed (self-hosted woff2, 500 and 700, Latin subset) sets numerals and English signage. Chinese falls through to **Snake HK**: Noto Sans HK (SIL OFL 1.1) cut by `tools/make_cjk_font.py` to the characters the page uses, at static 500 and 700, about 18 KB each, renamed as the licence requires. Platform Hei faces remain only as a last fallback.
 
 ### Hierarchy
-- **Score** (700, 48px, line-height 0.95, tabular numerals): the platform-display count of stations.
-- **Display** (700, 32px, 0.08em tracking): the 貪食蛇 title in the display strip.
-- **Title** (700, 22–26px, 0.06em): panel headings (列車停駛, 設定).
-- **Body** (500, 17–19px): hints and stat rows.
-- **Label EN** (500, 14–15px, 0.22em tracking): SNAKE LINE, SERVICE SUSPENDED, PAUSED, SETTINGS.
+- **Score** (700, 48px, 42px on short screens, line-height 0.95, tabular): the platform-display station count.
+- **Display** (700, 32px, 0.08em): the 貪食蛇 title.
+- **Stat** (700, 28px, tabular): result numbers; also the title on short screens.
+- **Action** (700, 24px, 0.14em): primary button labels.
+- **Title** (700, 22px, 0.06em): panel and state headings (列車停駛, 設定, 暫停中, 請打直手機玩).
+- **Lead** (700, 19px): the swipe hint.
+- **Body** (500, 17px): toggles, unit labels.
+- **Caption** (500, 15px): best score line, secondary hints, stat labels.
+- **Label EN** (500, 14px, 0.22em): SNAKE LINE (15px), SERVICE SUSPENDED, PAUSED, SETTINGS.
+
+### Named Rules
+**The Every Glyph Rule.** Any new Chinese text means re-running `tools/make_cjk_font.py`, or the missing characters silently fall back to a platform face.
 
 ## Layout
 A single portrait column, max 480px wide, filling `100dvh` with safe-area padding (15px sides). Top to bottom: the platform display (min 96px), the stage (flex 1, centred square board sized `min(100cqw, 100cqh)`), and the thumb-zone controls. Sections are 20px apart (14px under 700px height). When the D-pad is on, the controls reserve its height (186px, or 156px on short screens) so the board never resizes between states. The board is a 20×20 grid; line width is 0.58 of a cell and the bend radius half a cell.
@@ -128,7 +163,7 @@ A single portrait column, max 480px wide, filling `100dvh` with safe-area paddin
 Flat. Depth comes from tonal layering only: the radial enamel field, and translucent enamel panels (88–96% Enamel Deep) over the board. There are no box shadows.
 
 ## Shapes
-Rounded rectangles throughout: 10px board outline, 12px controls, 14px display strip and panels, fully rounded pill switches. Outlines are 2px Porcelain; dividers are 1px Porcelain at 22% opacity. On the board, every form is a line, tick or circle with round caps.
+Rounded rectangles throughout: 10px board outline, 12px controls, 14px display strip and panels, fully rounded pills (999px) for switches and the record badge. Outlines are 2px Porcelain; dividers are 1px Porcelain at 22% opacity. On the board, every form is a line, tick or circle with round caps.
 
 ## Components
 - **Platform display:** a 2px Porcelain outlined strip with the route mark (a scarlet line with a rounded bend running into a porcelain interchange ring), the bilingual title, and the score right-aligned with 最高 below.
@@ -151,5 +186,3 @@ Rounded rectangles throughout: 10px board outline, 12px controls, 14px display s
 - **Don't** reproduce any real railway operator's logo, line names or official colour set.
 - **Don't** add drop shadows or glass blur; depth is tonal.
 - **Don't** introduce a second accent colour beside Line Scarlet and Interchange Amber.
-
-<!-- Not canonized: the Chinese display voice currently falls back to the platform Hei face. The craft floor treats a system display face as a defect, so future surfaces must not copy this as a rule. Replace it with a self-hosted, subsetted open-licence Chinese face. -->

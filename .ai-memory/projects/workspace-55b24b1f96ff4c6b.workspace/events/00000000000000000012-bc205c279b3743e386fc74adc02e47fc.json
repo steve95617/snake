@@ -1,0 +1,81 @@
+{
+  "payload": {
+    "artifacts": [],
+    "attempts": [],
+    "base_entity_revisions": {
+      "state": 1
+    },
+    "blockers": [
+      "Cloudflare Pages 連 repo 要用戶自己做"
+    ],
+    "branch": "main",
+    "checkpoint_id": "bc205c279b3743e386fc74adc02e47fc",
+    "checks": [
+      {
+        "kind": "browser",
+        "result": "verified",
+        "summary": "document.fonts.check Snake HK 500/700 覆蓋所有中文字，包括動態文字"
+      },
+      {
+        "kind": "browser",
+        "result": "verified",
+        "summary": "375x812 完場 panel、設定、重新開始；console 冇新 error"
+      },
+      {
+        "kind": "command",
+        "result": "verified: 0 findings",
+        "summary": "impeccable detect"
+      }
+    ],
+    "completed": [
+      "用戶批准下載 Noto Sans HK；已由 google/fonts 下載（11,905,808 bytes，同 listing 一致）同 OFL.txt",
+      "tools/make_cjk_font.py：79 個中文字，500/700 static instance，改名 Snake HK，輸出 woff（本機冇 brotli 所以唔用 woff2），各約 18KB",
+      "接入 index.html @font-face + preload，sw.js VERSION v2 加入字體",
+      "impeccable finish review 第 1 項（系統中文顯示字體）已解決；detector 0 finding",
+      "整理 type scale（刪咗舊 .row CSS、size 對齊），DESIGN.md + design.json 更新，刪咗 not-canonized 備註",
+      "修正：喺完場畫面開設定會重畫食物同紅綫；vibrate 只喺用戶互動後先叫"
+    ],
+    "created_at": "2026-12-19T14:08:16.959856+00:00",
+    "decision_updates": [],
+    "details_markdown": "部署狀態：仍未部署。中文字體係 Noto Sans HK subset，改名 Snake HK，因為 OFL 保留咗 'Source' 呢個名。",
+    "dirty_paths": [
+      "M .ai-memory/INDEX.md",
+      " M .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/CURRENT.json",
+      " M .impeccable/design.json",
+      " M CLAUDE.md",
+      " M DESIGN.md",
+      " M public/index.html",
+      " M public/sw.js",
+      "?? .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/events/00000000000000000011-c3169dce00564208b1a2759079cb9e19.json",
+      "?? .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/sessions/c3169dce00564208b1a2759079cb9e19.md",
+      "?? .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/views/00000011-61285ef30a60/",
+      "?? public/fonts/OFL-NotoSansHK.txt",
+      "?? public/fonts/snake-hk-500.woff",
+      "?? public/fonts/snake-hk-700.woff",
+      "?? tools/make_cjk_font.py"
+    ],
+    "head": "e8783687d4852d4a19337aa8b34dd1670be33140",
+    "in_progress": [
+      "commit + push 字體更新去 main"
+    ],
+    "kind": "semantic",
+    "next_actions": [
+      "用戶喺 Cloudflare 建立 Pages project（output dir public）之後，檢查 pages.dev 網址",
+      "用戶真機測試 iPhone + Android"
+    ],
+    "pending_turn": "1e5c61cda6ec40bc95c55165b360109b",
+    "project_id": "workspace-55b24b1f96ff4c6b.workspace",
+    "provider": "claude",
+    "repo": "/Users/steve/Desktop/claude_folder/claude_code/snake",
+    "schema_version": 1,
+    "session_id": "992c0c0d-5ad0-42b7-bfdf-57cf56d9b407",
+    "sources": [
+      "google/fonts repo via gh api",
+      "browser tests localhost:8765"
+    ],
+    "task_updates": [],
+    "workspace_id": "workspace-55b24b1f96ff4c6b"
+  },
+  "sequence": 12,
+  "sha256": "4cbe2a96f23448b20f6d745d7e6d306a492288c6759992d871e96a7ae9327a11"
+}

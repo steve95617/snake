@@ -14,6 +14,7 @@
 ## 結構
 
 - `public/`：唯一會部署嘅資料夾（`index.html` 包晒 HTML/CSS/JS、`sw.js`、`manifest.webmanifest`、`_headers`、`fonts/`、`icons/`）。其他檔案唔好放入 `public/`。
+- `tools/make_cjk_font.py`：由 Noto Sans HK（OFL）抽出 `public/index.html` 同 manifest 用到嘅中文字，輸出 `public/fonts/snake-hk-500.woff`／`-700.woff`。**加咗新中文字就要重新行**（原檔要另外下載：google/fonts `ofl/notosanshk/NotoSansHK[wght].ttf`）。
 - `tools/make_icons.py`：用 Pillow 畫 app icon，輸出去 `public/icons/`。改完 icon 要再行 impeccable `embed-prompt` 補返來源標記。
 - 冇 build step、冇外部套件。
 

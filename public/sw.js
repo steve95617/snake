@@ -1,7 +1,7 @@
 // 貪食蛇 service worker: network-first so new versions arrive on the next
 // open, with the cache as the offline fallback. Bump VERSION when the file
 // list changes.
-const VERSION = "v1";
+const VERSION = "v2";
 const CACHE = "snake-" + VERSION;
 const FILES = [
   "./",
@@ -9,6 +9,8 @@ const FILES = [
   "manifest.webmanifest",
   "fonts/barlow-semi-condensed-500-latin.woff2",
   "fonts/barlow-semi-condensed-700-latin.woff2",
+  "fonts/snake-hk-500.woff",
+  "fonts/snake-hk-700.woff",
   "icons/icon-192.png",
   "icons/icon-512.png",
   "icons/icon-maskable-512.png",
