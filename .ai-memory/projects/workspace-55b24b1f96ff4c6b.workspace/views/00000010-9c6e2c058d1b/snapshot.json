@@ -1,0 +1,229 @@
+{
+  "conflicts": [],
+  "entities": {
+    "state": {
+      "branch": null,
+      "checkpoint_id": "initialization-887bc0febb1846e9a7cb9a64b943843f",
+      "head": null,
+      "objective": "snake：目標待工作 agent 根據用戶要求填寫。",
+      "provider": "memoryctl",
+      "revision": 1,
+      "session_id": "bootstrap",
+      "stage": "initialized",
+      "updated_at": "2026-12-19T13:37:56.158094+00:00",
+      "verification": "reported"
+    }
+  },
+  "sequence": 10,
+  "sessions": {
+    "claude:992c0c0d-5ad0-42b7-bfdf-57cf56d9b407": {
+      "artifacts": [],
+      "attempts": [],
+      "base_entity_revisions": {
+        "state": 1
+      },
+      "blockers": [
+        "finish review 仲有一項：中文標題用緊系統 Hei 字體；本機冇開源中文字體，要下載 Noto Sans HK 再 subset，需要用戶批准"
+      ],
+      "branch": "main",
+      "checkpoint_id": "993e11f3e5f949bfa1eb876f4956aefc",
+      "checks": [
+        {
+          "kind": "browser",
+          "result": "verified",
+          "summary": "localhost:8765 手機同桌面尺寸 play-through"
+        },
+        {
+          "kind": "command",
+          "result": "verified: all ok, [] findings",
+          "summary": "impeccable first-viewport + detect"
+        },
+        {
+          "kind": "command",
+          "result": "verified: no issues",
+          "summary": "memoryctl doctor"
+        }
+      ],
+      "completed": [
+        "用戶喺決策頁揀咗『深夜鐵路圖』（challenger-transit，code-led）",
+        "寫好 direction contract（.impeccable/surfaces/index-html.md）",
+        "喺 public/ 寫好遊戲：index.html（inline CSS/JS）、sw.js（network-first）、manifest、_headers、Barlow 字型、icons（tools/make_icons.py）",
+        "Browser 測試（375x812、375x667、1440x900）：開始、操控、食嘢、加速、撞牆、暫停、設定、方向掣唔會令遊戲區變大細",
+        "修正：food 動畫半徑變負數令 rAF 停咗；轉角站點；完場 panel 遮住條綫；roundel 被切；暫停底色；disabled 樣式",
+        "impeccable first-viewport 檢查全過，detect 冇 finding；inline finish review＝fix，已修 2/3",
+        "寫好 DESIGN.md 同 .impeccable/design.json；icons 已嵌入來源標記",
+        "CLAUDE.md 加咗目標、結構、運行、驗證、部署規則"
+      ],
+      "created_at": "2026-12-19T14:03:46.956128+00:00",
+      "decision_updates": [],
+      "details_markdown": "",
+      "dirty_paths": [
+        "A  .ai-memory/INDEX.md",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/CURRENT.json",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/events/00000000000000000001-initialization-887bc0febb1846e9a7cb9a64b943843f.json",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/events/00000000000000000002-ab1f78c7896a46d78b4fbd57c51c7a2c.json",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/events/00000000000000000003-incomplete-492b1a2c89dbf772cdf5bc9d45e19b45.json",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/events/00000000000000000004-9db6bdc838f14a1aa1c1fe8b4cb857d6.json",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/events/00000000000000000005-ab9623213565479c95208bcd9d266cbc.json",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/events/00000000000000000006-afd480fd4b804471925340395f10753d.json",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/events/00000000000000000007-80a08e5cbd6a44268fe88d81e54cef1e.json",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/events/00000000000000000008-f037c833550a48fc8945bfe5cd303f12.json",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/events/00000000000000000009-668e1a712cc0411380874f572dfe2cfb.json",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/sessions/668e1a712cc0411380874f572dfe2cfb.md",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/sessions/80a08e5cbd6a44268fe88d81e54cef1e.md",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/sessions/9db6bdc838f14a1aa1c1fe8b4cb857d6.md",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/sessions/ab1f78c7896a46d78b4fbd57c51c7a2c.md",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/sessions/ab9623213565479c95208bcd9d266cbc.md",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/sessions/afd480fd4b804471925340395f10753d.md",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/sessions/f037c833550a48fc8945bfe5cd303f12.md",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/sessions/incomplete-492b1a2c89dbf772cdf5bc9d45e19b45.md",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/sessions/initialization-887bc0febb1846e9a7cb9a64b943843f.md",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/views/00000001-2ecba2c2a25f/DECISIONS.md",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/views/00000001-2ecba2c2a25f/STATE.md",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/views/00000001-2ecba2c2a25f/TASKS.md",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/views/00000001-2ecba2c2a25f/snapshot.json",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/views/00000002-c24f9121b1af/DECISIONS.md",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/views/00000002-c24f9121b1af/STATE.md",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/views/00000002-c24f9121b1af/TASKS.md",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/views/00000002-c24f9121b1af/snapshot.json",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/views/00000003-a60b5258a9dd/DECISIONS.md",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/views/00000003-a60b5258a9dd/STATE.md",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/views/00000003-a60b5258a9dd/TASKS.md",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/views/00000003-a60b5258a9dd/snapshot.json",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/views/00000004-9a44a722e561/DECISIONS.md",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/views/00000004-9a44a722e561/STATE.md",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/views/00000004-9a44a722e561/TASKS.md",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/views/00000004-9a44a722e561/snapshot.json",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/views/00000005-5fb77ef349fd/DECISIONS.md",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/views/00000005-5fb77ef349fd/STATE.md",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/views/00000005-5fb77ef349fd/TASKS.md",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/views/00000005-5fb77ef349fd/snapshot.json",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/views/00000006-98ca075e9ca2/DECISIONS.md",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/views/00000006-98ca075e9ca2/STATE.md",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/views/00000006-98ca075e9ca2/TASKS.md",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/views/00000006-98ca075e9ca2/snapshot.json",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/views/00000007-b72b4c312bfe/DECISIONS.md",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/views/00000007-b72b4c312bfe/STATE.md",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/views/00000007-b72b4c312bfe/TASKS.md",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/views/00000007-b72b4c312bfe/snapshot.json",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/views/00000008-4be21dd1ab0e/DECISIONS.md",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/views/00000008-4be21dd1ab0e/STATE.md",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/views/00000008-4be21dd1ab0e/TASKS.md",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/views/00000008-4be21dd1ab0e/snapshot.json",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/views/00000009-9ed696755d3a/DECISIONS.md",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/views/00000009-9ed696755d3a/STATE.md",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/views/00000009-9ed696755d3a/TASKS.md",
+        "A  .ai-memory/projects/workspace-55b24b1f96ff4c6b.workspace/views/00000009-9ed696755d3a/snapshot.json",
+        "A  .ai-memory/registry.json",
+        "A  .ai-project.json",
+        "A  .claude/launch.json",
+        "A  .gitignore",
+        "A  .impeccable/design.json",
+        "A  .impeccable/surfaces/index-html.md",
+        "A  AGENTS.md",
+        "AM CLAUDE.md",
+        "A  DESIGN.md",
+        "A  PRODUCT.md",
+        "A  public/_headers",
+        "A  public/fonts/barlow-semi-condensed-500-latin.woff2",
+        "A  public/fonts/barlow-semi-condensed-700-latin.woff2",
+        "A  public/icons/apple-touch-icon.png",
+        "A  public/icons/icon-192.png",
+        "A  public/icons/icon-512.png",
+        "A  public/icons/icon-maskable-512.png",
+        "A  public/index.html",
+        "A  public/manifest.webmanifest",
+        "A  public/sw.js",
+        "A  tools/make_icons.py"
+      ],
+      "head": null,
+      "in_progress": [
+        "git init + 開私人 repo steve95617/snake 並 push（用戶已批准）"
+      ],
+      "kind": "semantic",
+      "next_actions": [
+        "push 之後引導用戶連 Cloudflare Pages（output dir public）",
+        "問用戶准唔准下載中文字體"
+      ],
+      "pending_turn": "a28d09c933504edf89740286de23f4d8",
+      "project_id": "workspace-55b24b1f96ff4c6b.workspace",
+      "provider": "claude",
+      "repo": "/Users/steve/Desktop/claude_folder/claude_code/snake",
+      "schema_version": 1,
+      "session_id": "992c0c0d-5ad0-42b7-bfdf-57cf56d9b407",
+      "sources": [
+        "impeccable outputs; browser tests on localhost:8765"
+      ],
+      "task_updates": [],
+      "workspace_id": "workspace-55b24b1f96ff4c6b"
+    },
+    "claude:claude-grill-snake-20261219213759": {
+      "artifacts": [],
+      "attempts": [],
+      "base_entity_revisions": {
+        "state": 1
+      },
+      "blockers": [],
+      "branch": null,
+      "checkpoint_id": "ab1f78c7896a46d78b4fbd57c51c7a2c",
+      "checks": [
+        {
+          "kind": "command",
+          "result": "verified",
+          "summary": "which node npm npx wrangler git gh; node -v"
+        }
+      ],
+      "completed": [
+        "memoryctl init 建立 project memory（CLAUDE.md canonical, AGENTS.md 入口）",
+        "環境檢查：資料夾原本空白；node v22.23.1、npm/npx、git、gh 已安裝；wrangler 未安裝"
+      ],
+      "created_at": "2026-12-19T13:37:59.127775+00:00",
+      "decision_updates": [],
+      "details_markdown": "Hooks 未提供 session ID；本 session ID 為自建 claude-grill-snake-20261219213759（hooks 未驗證）。",
+      "dirty_paths": [],
+      "head": null,
+      "in_progress": [
+        "/grill-me 需求訪問：貪食蛇手機網頁遊戲，部署 Cloudflare — 第 1 輪問題已發出，等用戶回答"
+      ],
+      "kind": "semantic",
+      "next_actions": [
+        "收集第 1 輪答案（受眾、操控、規則、技術棧、部署方式、PWA、介面語言）",
+        "計算下一輪 frontier（排行榜、域名、視覺/音效等）",
+        "用戶確認共識前唔寫 code"
+      ],
+      "pending_turn": null,
+      "project_id": "workspace-55b24b1f96ff4c6b.workspace",
+      "provider": "claude",
+      "repo": "/Users/steve/Desktop/claude_folder/claude_code/snake",
+      "schema_version": 1,
+      "session_id": "claude-grill-snake-20261219213759",
+      "sources": [
+        "user prompt 2026-12-19"
+      ],
+      "task_updates": [],
+      "workspace_id": "workspace-55b24b1f96ff4c6b"
+    },
+    "memoryctl:bootstrap": {
+      "base_entity_revisions": {
+        "state": 0
+      },
+      "checkpoint_id": "initialization-887bc0febb1846e9a7cb9a64b943843f",
+      "completed": [
+        "建立 project ID、規則入口同 memory store。"
+      ],
+      "created_at": "2026-12-19T13:37:56.158094+00:00",
+      "details_markdown": "初始化只確認檔案存在，未驗證研究結論、code 測試或 runtime。",
+      "kind": "bootstrap",
+      "project_id": "workspace-55b24b1f96ff4c6b.workspace",
+      "provider": "memoryctl",
+      "schema_version": 1,
+      "session_id": "bootstrap",
+      "state_update": {
+        "objective": "snake：目標待工作 agent 根據用戶要求填寫。",
+        "stage": "initialized",
+        "verification": "reported"
+      },
+      "workspace_id": "workspace-55b24b1f96ff4c6b"
+    }
+  }
+}

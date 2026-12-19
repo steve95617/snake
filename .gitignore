@@ -1,0 +1,11 @@
+
+
+# Shared memory 短期鎖同 session 狀態
+.ai-memory/.runtime/
+
+# impeccable review captures (regenerated each review)
+.impeccable/review/
+# local-only Claude settings
+.claude/settings.local.json
+.DS_Store
+__pycache__/

@@ -1,0 +1,42 @@
+{
+  "conflicts": [],
+  "entities": {
+    "state": {
+      "branch": null,
+      "checkpoint_id": "initialization-887bc0febb1846e9a7cb9a64b943843f",
+      "head": null,
+      "objective": "snake：目標待工作 agent 根據用戶要求填寫。",
+      "provider": "memoryctl",
+      "revision": 1,
+      "session_id": "bootstrap",
+      "stage": "initialized",
+      "updated_at": "2026-12-19T13:37:56.158094+00:00",
+      "verification": "reported"
+    }
+  },
+  "sequence": 1,
+  "sessions": {
+    "memoryctl:bootstrap": {
+      "base_entity_revisions": {
+        "state": 0
+      },
+      "checkpoint_id": "initialization-887bc0febb1846e9a7cb9a64b943843f",
+      "completed": [
+        "建立 project ID、規則入口同 memory store。"
+      ],
+      "created_at": "2026-12-19T13:37:56.158094+00:00",
+      "details_markdown": "初始化只確認檔案存在，未驗證研究結論、code 測試或 runtime。",
+      "kind": "bootstrap",
+      "project_id": "workspace-55b24b1f96ff4c6b.workspace",
+      "provider": "memoryctl",
+      "schema_version": 1,
+      "session_id": "bootstrap",
+      "state_update": {
+        "objective": "snake：目標待工作 agent 根據用戶要求填寫。",
+        "stage": "initialized",
+        "verification": "reported"
+      },
+      "workspace_id": "workspace-55b24b1f96ff4c6b"
+    }
+  }
+}

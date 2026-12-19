@@ -1,0 +1,15 @@
+{
+  "canonical_rules": "CLAUDE.md",
+  "projects": {
+    "workspace-55b24b1f96ff4c6b.workspace": {
+      "agents_template_sha256": "f37a03408e3fb6fc3633102a9a6e517b4dcd5bfaa3dc6b89acb4fefcb031c615",
+      "canonical_rules": "CLAUDE.md",
+      "kind": "directory",
+      "name": "snake",
+      "path": ".",
+      "status": "bootstrapped"
+    }
+  },
+  "schema_version": 1,
+  "workspace_id": "workspace-55b24b1f96ff4c6b"
+}

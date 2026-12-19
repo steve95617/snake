@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-19T14:03:00.090811+00:00",
+  "title": "Design System: 貪食蛇",
+  "extensions": {
+    "colorMeta": {
+      "midnight-enamel": {
+        "role": "neutral",
+        "displayName": "Midnight Enamel",
+        "canonical": "#0b1230",
+        "tonalRamp": [
+          "#05081a",
+          "#070c22",
+          "#0b1230",
+          "#142152",
+          "#22327a",
+          "#3d4f9e",
+          "#8d99c8",
+          "#e6e9f5"
+        ]
+      },
+      "enamel-deep": {
+        "role": "neutral",
+        "displayName": "Enamel Deep",
+        "canonical": "#070c22"
+      },
+      "enamel-lift": {
+        "role": "neutral",
+        "displayName": "Enamel Lift",
+        "canonical": "#142152"
+      },
+      "porcelain": {
+        "role": "neutral",
+        "displayName": "Porcelain",
+        "canonical": "#f5f5f2",
+        "tonalRamp": [
+          "#262624",
+          "#45453f",
+          "#6b6b65",
+          "#94948d",
+          "#bdbdb6",
+          "#dcdcd6",
+          "#ecece8",
+          "#f5f5f2"
+        ]
+      },
+      "porcelain-soft": {
+        "role": "neutral",
+        "displayName": "Porcelain Soft",
+        "canonical": "#b9c1dc"
+      },
+      "line-scarlet": {
+        "role": "primary",
+        "displayName": "Line Scarlet",
+        "canonical": "#e21d2d",
+        "tonalRamp": [
+          "#3a0509",
+          "#6b0a12",
+          "#b8121f",
+          "#e21d2d",
+          "#ec4a55",
+          "#f27d85",
+          "#f8b2b7",
+          "#fde6e8"
+        ]
+      },
+      "scarlet-press": {
+        "role": "primary",
+        "displayName": "Scarlet Press",
+        "canonical": "#b8121f"
+      },
+      "interchange-amber": {
+        "role": "tertiary",
+        "displayName": "Interchange Amber",
+        "canonical": "#ffc20e",
+        "tonalRamp": [
+          "#3d2c00",
+          "#6b4d00",
+          "#a37500",
+          "#d9a000",
+          "#ffc20e",
+          "#ffd44f",
+          "#ffe58f",
+          "#fff6d6"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The 貪食蛇 title in the platform display."
+      },
+      "score": {
+        "displayName": "Score",
+        "purpose": "Platform-display station count, tabular numerals."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Panel headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Hints and stat rows."
+      },
+      "label-en": {
+        "displayName": "Label EN",
+        "purpose": "Spaced English sign sub-labels."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Overlay rise (420ms), score bump (380ms), switches (200–240ms)."
+      },
+      {
+        "name": "line-drain",
+        "value": "720ms cubic ease-out",
+        "purpose": "Crash: the line drains to suspended grey from crash point to tail."
+      },
+      {
+        "name": "bite-ring",
+        "value": "420ms cubic ease-out",
+        "purpose": "Expanding ring where food was eaten."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "short",
+        "value": "max-height: 700px"
+      },
+      {
+        "name": "landscape-phone",
+        "value": "orientation: landscape and max-height: 520px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one primary action: 開車, 繼續 or 再開車.",
+      "html": "<button class=\"ds-btn-primary\">開車 <svg viewBox=\"0 0 22 22\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 11h15M12 5l6 6-6 6\"/></svg></button>",
+      "css": ".ds-btn-primary{display:inline-flex;align-items:center;gap:12px;height:62px;padding:0 40px;border:0;border-radius:12px;background:#e21d2d;color:#f5f5f2;font:700 24px/1 'Barlow Semi Condensed','PingFang HK',sans-serif;letter-spacing:.14em;cursor:pointer;transition:transform 120ms cubic-bezier(.16,1,.3,1),background 120ms}.ds-btn-primary:hover{background:#ec4a55}.ds-btn-primary:active{background:#b8121f;transform:scale(.98)}.ds-btn-primary:focus-visible{outline:3px solid #ffc20e;outline-offset:3px}"
+    },
+    {
+      "name": "Icon Button",
+      "kind": "button",
+      "refersTo": "button-icon",
+      "description": "Outlined square for sound, settings and pause.",
+      "html": "<button class=\"ds-btn-icon\" aria-label=\"設定\"><svg viewBox=\"0 0 26 26\" width=\"26\" height=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\"><path d=\"M3 8h20M3 18h20\"/><circle cx=\"9\" cy=\"8\" r=\"3\" fill=\"#0b1230\"/><circle cx=\"17\" cy=\"18\" r=\"3\" fill=\"#0b1230\"/></svg></button>",
+      "css": ".ds-btn-icon{display:inline-grid;place-items:center;width:62px;height:62px;border:2px solid #f5f5f2;border-radius:12px;background:#0b1230;color:#f5f5f2;cursor:pointer}.ds-btn-icon:hover{background:#142152}.ds-btn-icon:active{background:rgba(245,245,242,.14)}.ds-btn-icon:focus-visible{outline:3px solid #ffc20e;outline-offset:3px}"
+    },
+    {
+      "name": "Platform Display",
+      "kind": "custom",
+      "refersTo": "platform-display",
+      "description": "Title strip with route mark and station count.",
+      "html": "<div class=\"ds-display\"><svg viewBox=\"0 0 32 56\" width=\"32\" height=\"56\" fill=\"none\"><path d=\"M5 48h7a8 8 0 0 0 8-8V25\" stroke=\"#e21d2d\" stroke-width=\"8\" stroke-linecap=\"round\"/><circle cx=\"20\" cy=\"10\" r=\"6.5\" fill=\"#0b1230\" stroke=\"#f5f5f2\" stroke-width=\"3.5\"/></svg><div><div class=\"ds-display-title\">貪食蛇</div><div class=\"ds-display-en\">SNAKE LINE</div></div><div class=\"ds-display-count\"><b>12</b><span>站</span></div></div>",
+      "css": ".ds-display{display:flex;align-items:center;gap:14px;width:360px;padding:12px 18px;border:2px solid #f5f5f2;border-radius:14px;background:#0b1230;color:#f5f5f2;font-family:'Barlow Semi Condensed','PingFang HK',sans-serif}.ds-display-title{font-size:32px;font-weight:700;letter-spacing:.08em;line-height:1.1}.ds-display-en{font-size:15px;font-weight:500;letter-spacing:.22em;color:#b9c1dc}.ds-display-count{margin-left:auto;display:flex;align-items:baseline;gap:4px}.ds-display-count b{font-size:48px;line-height:.95;font-variant-numeric:tabular-nums}.ds-display-count span{font-size:17px;font-weight:700;color:#b9c1dc}"
+    },
+    {
+      "name": "Result Panel",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "Bilingual end-of-run sheet over the lower board.",
+      "html": "<div class=\"ds-panel\"><div class=\"ds-panel-h\">列車停駛 <span class=\"ds-badge\">新紀錄</span></div><div class=\"ds-panel-en\">SERVICE SUSPENDED</div><div class=\"ds-stats\"><div>今程 <b>12</b></div><div>最高紀錄 <b>30</b></div></div></div>",
+      "css": ".ds-panel{width:340px;padding:14px 16px 12px;border:2px solid #f5f5f2;border-radius:14px;background:#070c22;color:#f5f5f2;font-family:'Barlow Semi Condensed','PingFang HK',sans-serif}.ds-panel-h{display:flex;align-items:center;gap:12px;font-size:22px;font-weight:700;letter-spacing:.06em}.ds-panel-en{font-size:14px;letter-spacing:.22em;color:#b9c1dc}.ds-badge{display:inline-flex;align-items:center;height:28px;padding:0 10px;border-radius:14px;background:#ffc20e;color:#0b1230;font-size:15px}.ds-stats{display:flex;margin-top:10px;padding-top:8px;border-top:1px solid rgba(245,245,242,.22);color:#b9c1dc;font-size:15px}.ds-stats>div{flex:1;display:flex;justify-content:space-between;align-items:baseline}.ds-stats>div+div{margin-left:14px;padding-left:14px;border-left:1px solid rgba(245,245,242,.22)}.ds-stats b{font-size:28px;color:#f5f5f2}"
+    },
+    {
+      "name": "Switch",
+      "kind": "input",
+      "refersTo": "",
+      "description": "Settings toggle (sound, D-pad).",
+      "html": "<button class=\"ds-switch\" role=\"switch\" aria-checked=\"true\"><span>音效</span><i></i></button>",
+      "css": ".ds-switch{display:flex;align-items:center;justify-content:space-between;width:300px;min-height:58px;border:0;background:#070c22;color:#f5f5f2;font:500 18px 'Barlow Semi Condensed','PingFang HK',sans-serif;cursor:pointer}.ds-switch i{position:relative;width:56px;height:32px;border-radius:16px;border:2px solid #e21d2d;background:#e21d2d}.ds-switch i::after{content:'';position:absolute;top:4px;left:28px;width:20px;height:20px;border-radius:50%;background:#f5f5f2}.ds-switch:focus-visible{outline:3px solid #ffc20e;outline-offset:3px}"
+    },
+    {
+      "name": "Rail Line (signature)",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "The snake: scarlet line, rounded bends, station ticks, train dot, interchange ring.",
+      "html": "<svg class=\"ds-line\" viewBox=\"0 0 200 120\" width=\"200\" height=\"120\"><rect width=\"200\" height=\"120\" rx=\"10\" fill=\"#0b1230\"/><path d=\"M20 95H85a10 10 0 0 0 10-10V45a10 10 0 0 1 10-10h45\" fill=\"none\" stroke=\"#e21d2d\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M50 86v18M86 65h18\" stroke=\"#f5f5f2\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"35\" r=\"3.5\" fill=\"#f5f5f2\"/><circle cx=\"178\" cy=\"35\" r=\"6\" fill=\"#0b1230\" stroke=\"#f5f5f2\" stroke-width=\"2.6\"/></svg>",
+      "css": ".ds-line{display:block}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Midnight Line Map",
+    "overview": "The whole game is a network map fired in midnight-blue enamel. The snake is not a creature made of blocks: it is one scarlet rail line being laid across the map, turning only at right angles on rounded bends. Every bite opens a station, and the station tick stays where it was eaten until the tail passes. A crash suspends the line: it drains to a grey dashed route from the crash point back to the tail, and a no-entry roundel marks where it stopped.\n\nChrome behaves like station furniture: outlined porcelain frames, bilingual labels (Chinese over spaced English caps), and platform-display numerals. The board leads and everything else recedes; nothing sits on the board during play.\n\nThe dark ground comes from where people play: in a lit MTR carriage and in bed at night. It is not a category default.",
+    "keyCharacteristics": [
+      "One scarlet line, burning brightest, on a quiet enamel field with a faint porcelain dot grid.",
+      "Station ticks across the line where food was eaten; the food itself is a porcelain interchange ring.",
+      "Amber is held back for the interchange that raises the speed and for the new-record badge.",
+      "Bilingual station-sign labelling: 列車停駛 / SERVICE SUSPENDED, 暫停中 / PAUSED, 設定 / SETTINGS."
+    ],
+    "rules": [
+      {
+        "name": "The One Line Rule",
+        "body": "Scarlet belongs to the line and to the single primary action. Never use it for decoration or as a second accent.",
+        "section": "colors"
+      },
+      {
+        "name": "The Held Amber Rule",
+        "body": "Amber means something is about to change (speed, a record). If it appears without a state change, it is wrong.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do draw every board element as line, tick or ring in Porcelain, Line Scarlet or Interchange Amber on Midnight Enamel.",
+      "Do pair each state heading with a spaced English caps sub-label in Porcelain Soft.",
+      "Do keep the board clear of chrome during play; overlays sit only on the lower board when not playing.",
+      "Do draw icons as SVG strokes that match the 2.2–2.6 stroke family."
+    ],
+    "donts": [
+      "Don't use blocks, apples, glow or neon; that is the category default this world refuses.",
+      "Don't reproduce any real railway operator's logo, line names or official colour set.",
+      "Don't add drop shadows or glass blur; depth is tonal.",
+      "Don't introduce a second accent colour beside Line Scarlet and Interchange Amber."
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "payload": {
+    "blockers": [
+      "handoff incomplete：未收到本輪語意 checkpoint。"
+    ],
+    "branch": null,
+    "checkpoint_id": "incomplete-492b1a2c89dbf772cdf5bc9d45e19b45",
+    "created_at": "2026-12-19T13:38:26.820994+00:00",
+    "details_markdown": "Stop 保存當時 Git facts。未推斷完成狀態，未複製 raw transcript。",
+    "dirty_paths": [],
+    "head": null,
+    "kind": "incomplete",
+    "project_id": "workspace-55b24b1f96ff4c6b.workspace",
+    "provider": "claude",
+    "repo": "/Users/steve/Desktop/claude_folder/claude_code/snake",
+    "schema_version": 1,
+    "session_id": "992c0c0d-5ad0-42b7-bfdf-57cf56d9b407",
+    "workspace_id": "workspace-55b24b1f96ff4c6b"
+  },
+  "sequence": 3,
+  "sha256": "8e4fa187fa7d022c6c4601e249500a519c3de2563255b34d1b726abc5cc63833"
+}
