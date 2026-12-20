@@ -1,11 +1,10 @@
 // 貪食蛇 service worker: network-first so new versions arrive on the next
 // open, with the cache as the offline fallback. Bump VERSION when the file
 // list changes.
-const VERSION = "v2";
+const VERSION = "v3";
 const CACHE = "snake-" + VERSION;
 const FILES = [
-  "./",
-  "index.html",
+  "./", // the page itself; hosts may redirect /index.html to /, so never cache that path
   "manifest.webmanifest",
   "fonts/barlow-semi-condensed-500-latin.woff2",
   "fonts/barlow-semi-condensed-700-latin.woff2",
@@ -35,12 +34,16 @@ self.addEventListener("fetch", (e) => {
   e.respondWith(
     fetch(req, { cache: "no-cache" })
       .then((res) => {
-        if (res.ok) {
+        if (res.ok && !res.redirected) {
           const copy = res.clone();
           caches.open(CACHE).then((c) => c.put(req, copy));
         }
         return res;
       })
-      .catch(() => caches.match(req, { ignoreSearch: true }).then((hit) => hit || caches.match("index.html")))
+      .catch(() =>
+        caches.match(req, { ignoreSearch: true }).then((hit) =>
+          hit || (req.mode === "navigate" ? caches.match("./") : undefined)
+        )
+      )
   );
 });

@@ -30,4 +30,6 @@
 
 ## 部署
 
-- Cloudflare Pages 連 GitHub `steve95617/snake`（私人 repo），production branch `main`，build command 留空，build output directory `public`。
+- 已部署喺 Cloudflare **Workers**（static assets），網址 https://snake-steve.steve-sub.workers.dev ，連 GitHub `steve95617/snake`（私人 repo）`main`，push 就自動部署。設定喺 Cloudflare dashboard，repo 入面冇 wrangler 設定檔；只發佈 `public/`。
+- 呢個 host 會將 `/index.html` 307 轉去 `/`：service worker 只可以快取 `./`，唔好快取 `index.html`，亦唔好快取 redirect 回應。
+- 部署後檢查：`/`、`/sw.js`（要 `Cache-Control: no-cache`）、manifest、字體、icons 要 200；`/PRODUCT.md`、`/.ai-memory/INDEX.md` 要 404。

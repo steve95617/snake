@@ -1,0 +1,106 @@
+{
+  "conflicts": [],
+  "entities": {
+    "state": {
+      "branch": null,
+      "checkpoint_id": "initialization-887bc0febb1846e9a7cb9a64b943843f",
+      "head": null,
+      "objective": "snake：目標待工作 agent 根據用戶要求填寫。",
+      "provider": "memoryctl",
+      "revision": 1,
+      "session_id": "bootstrap",
+      "stage": "initialized",
+      "updated_at": "2026-12-19T13:37:56.158094+00:00",
+      "verification": "reported"
+    }
+  },
+  "sequence": 13,
+  "sessions": {
+    "claude:992c0c0d-5ad0-42b7-bfdf-57cf56d9b407": {
+      "blockers": [
+        "handoff incomplete：未收到本輪語意 checkpoint。"
+      ],
+      "branch": "main",
+      "checkpoint_id": "incomplete-c869336d81554e20113849caa09d2821",
+      "created_at": "2026-12-19T14:41:48.686393+00:00",
+      "details_markdown": "PreCompact 保存當時 Git facts。未推斷完成狀態，未複製 raw transcript。",
+      "dirty_paths": [],
+      "head": "b285f0768f6078560715e54259cb6988bfa41879",
+      "kind": "incomplete",
+      "project_id": "workspace-55b24b1f96ff4c6b.workspace",
+      "provider": "claude",
+      "repo": "/Users/steve/Desktop/claude_folder/claude_code/snake",
+      "schema_version": 1,
+      "session_id": "992c0c0d-5ad0-42b7-bfdf-57cf56d9b407",
+      "workspace_id": "workspace-55b24b1f96ff4c6b"
+    },
+    "claude:claude-grill-snake-20261219213759": {
+      "artifacts": [],
+      "attempts": [],
+      "base_entity_revisions": {
+        "state": 1
+      },
+      "blockers": [],
+      "branch": null,
+      "checkpoint_id": "ab1f78c7896a46d78b4fbd57c51c7a2c",
+      "checks": [
+        {
+          "kind": "command",
+          "result": "verified",
+          "summary": "which node npm npx wrangler git gh; node -v"
+        }
+      ],
+      "completed": [
+        "memoryctl init 建立 project memory（CLAUDE.md canonical, AGENTS.md 入口）",
+        "環境檢查：資料夾原本空白；node v22.23.1、npm/npx、git、gh 已安裝；wrangler 未安裝"
+      ],
+      "created_at": "2026-12-19T13:37:59.127775+00:00",
+      "decision_updates": [],
+      "details_markdown": "Hooks 未提供 session ID；本 session ID 為自建 claude-grill-snake-20261219213759（hooks 未驗證）。",
+      "dirty_paths": [],
+      "head": null,
+      "in_progress": [
+        "/grill-me 需求訪問：貪食蛇手機網頁遊戲，部署 Cloudflare — 第 1 輪問題已發出，等用戶回答"
+      ],
+      "kind": "semantic",
+      "next_actions": [
+        "收集第 1 輪答案（受眾、操控、規則、技術棧、部署方式、PWA、介面語言）",
+        "計算下一輪 frontier（排行榜、域名、視覺/音效等）",
+        "用戶確認共識前唔寫 code"
+      ],
+      "pending_turn": null,
+      "project_id": "workspace-55b24b1f96ff4c6b.workspace",
+      "provider": "claude",
+      "repo": "/Users/steve/Desktop/claude_folder/claude_code/snake",
+      "schema_version": 1,
+      "session_id": "claude-grill-snake-20261219213759",
+      "sources": [
+        "user prompt 2026-12-19"
+      ],
+      "task_updates": [],
+      "workspace_id": "workspace-55b24b1f96ff4c6b"
+    },
+    "memoryctl:bootstrap": {
+      "base_entity_revisions": {
+        "state": 0
+      },
+      "checkpoint_id": "initialization-887bc0febb1846e9a7cb9a64b943843f",
+      "completed": [
+        "建立 project ID、規則入口同 memory store。"
+      ],
+      "created_at": "2026-12-19T13:37:56.158094+00:00",
+      "details_markdown": "初始化只確認檔案存在，未驗證研究結論、code 測試或 runtime。",
+      "kind": "bootstrap",
+      "project_id": "workspace-55b24b1f96ff4c6b.workspace",
+      "provider": "memoryctl",
+      "schema_version": 1,
+      "session_id": "bootstrap",
+      "state_update": {
+        "objective": "snake：目標待工作 agent 根據用戶要求填寫。",
+        "stage": "initialized",
+        "verification": "reported"
+      },
+      "workspace_id": "workspace-55b24b1f96ff4c6b"
+    }
+  }
+}
